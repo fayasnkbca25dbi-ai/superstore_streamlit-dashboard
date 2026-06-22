@@ -9,7 +9,7 @@ st.set_page_config(
     page_icon="📊",
     layout='wide'
 )
-df=pd.read_csv(r'..\streamlit_dashborad\cleaned_superstore_cleaned.csv')
+df=pd.read_csv(r"cleaned_superstore_cleaned.csv")
 df['order_date']=pd.to_datetime(df['order_date'])
 
 with st.sidebar:
